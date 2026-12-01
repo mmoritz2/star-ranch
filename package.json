@@ -1,0 +1,10 @@
+{
+  "name": "star-ranch",
+  "private": true,
+  "description": "Star Ranch horse game. The playable site is index.html + game.js; the source is in src/.",
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --minify --target=es2018 --outfile=game.js --loader:.jsx=jsx --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\""
+  },
+  "dependencies": { "react": "18.3.1", "react-dom": "18.3.1", "three": "0.128.0", "tone": "14.7.77" },
+  "devDependencies": { "esbuild": "0.20.2" }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Star Ranch</title>
+<meta name="description" content="Star Ranch — collect, raise and ride horses, tame dragons and explore Willowmere.">
+<meta name="theme-color" content="#1a1040">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon-64.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Star Ranch">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+  /* Same base page styles the Claude app provides, so every screen lays out the same */
+  *,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:currentColor}
+  html{line-height:1.5;-webkit-text-size-adjust:100%;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  body{line-height:inherit}
+  h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}
+  h1,h2,h3,h4,h5,h6,p,blockquote,figure,hr,pre{margin:0}
+  button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;font-weight:inherit;line-height:inherit;color:inherit;margin:0;padding:0}
+  button,[type=button],[type=submit]{-webkit-appearance:button;background-color:transparent;background-image:none}
+  button,[role=button]{cursor:pointer}
+  img,svg,video,canvas{display:block;vertical-align:middle}
+  img,video{max-width:100%;height:auto}
+  ol,ul{list-style:none;margin:0;padding:0}
+  html,body{margin:0;padding:0;background:#1a1040;-webkit-text-size-adjust:100%;overscroll-behavior-y:none}
+  #root{min-height:100vh;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);box-sizing:border-box}
+  #boot{min-height:100vh;display:flex;align-items:center;justify-content:center;color:#F0E8D0;font:800 28px Georgia,serif;letter-spacing:4px}
+</style>
+</head>
+<body>
+<div id="root"><div id="boot">STAR RANCH</div></div>
+<noscript>Star Ranch needs JavaScript turned on.</noscript>
+<script src="game.js?v=850845d23b"></script>
+<script>
+  // Lets the game work offline and be installed on the home screen
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+</script>
+</body>
+</html>
